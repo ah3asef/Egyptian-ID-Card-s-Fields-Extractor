@@ -1,0 +1,14 @@
+# Core GUI
+streamlit>=1.50,<2.0
+
+# Field detection
+ultralytics>=8.3,<9.0
+# Match PaddleOCR/PaddleX's pinned opencv-contrib build to reduce cv2 conflicts.
+opencv-python==4.10.0.84
+numpy>=1.24,<2.4
+pillow>=10.0
+
+# Arabic OCR (CPU wheels)
+# For a CUDA build, install paddlepaddle-gpu separately; see README.md.
+paddlepaddle>=3.0,<4.0
+paddleocr>=3.0,<4.0
